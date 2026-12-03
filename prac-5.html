@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student registration form">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Online Student Registration for <b>CHITKARA UNIVERSITY, PUNJAB</b> admission in 2026</h1>
+    <p>Please fill in the details below.</p>
+
+    <form>
+
+       
+        <h2>Personal Details</h2>
+        <p>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+        </p>
+        
+        <p>
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" name="phone" placeholder="Enter your phone number">
+        </p>
+
+        
+        <h2>Account Details</h2>
+        <p>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+        </p>
+       
+
+        <h2>Gender</h2>
+        <p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </p>
+
+        <h2>Course</h2>
+        <p>
+            <label for="course">Select Course:</label>
+            <select id="course" name="course">
+                <option value="">-- Choose a course --</option>
+                <option value="cse">B.Tech Computer Science Core</option>
+                <option value="ece">B.Tech AI and ML</option>
+                <option value="me">B.Tech AI & FT</option>
+            </select>
+        </p>
+
+        <h2>Hobbies</h2>
+        <p>
+            <input type="checkbox" id="coding" name="interest" value="coding">
+            <label for="coding">Coding</label>
+
+            <input type="checkbox" id="sports" name="interest" value="sports">
+            <label for="sports">Sports</label>
+
+            <input type="checkbox" id="music" name="interest" value="music">
+            <label for="music">Music</label>
+        </p>
+
+        
+        <h2>Address</h2>
+        <p>
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your address"></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </p>
+
+    </form>
+
+</body>
+</html>
