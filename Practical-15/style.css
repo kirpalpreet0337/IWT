@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f6f9;
+}
+
+
+
+
+a:link    { color: #1a3c6e; }
+a:visited { color: purple; }
+
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+
+a:active {
+    color: orange;
+}
+
+
+input:focus {
+    background-color: lightyellow;
+    outline: 2px solid #1a3c6e;
+}
+
+
+li:first-child { font-weight: bold; }
+li:last-child  { color: gray; }
+
+
+li:nth-child(even) { background-color: #e8eef7; }
+
+
+button:hover {
+    background-color: green;
+    color: white;
+}
+
+
+h1::before {
+    content: "🎓 ";
+}
+
+
+h1::after {
+    content: " 🎓";
+}
+
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #1a3c6e;
+    margin-top: 5px;
+}
+
+
+li::before {
+    content: "✔ ";
+    color: green;
+}
+
+
+a[target="_blank"]::after {
+    content: " ↗";
+}
+
+
+.required label::after {
+    content: " *";
+    color: red;
+}
+
+
+.intro::first-letter {
+    font-size: 2em;
+    color: #1a3c6e;
+    font-weight: bold;
+}
+.intro::first-line {
+    font-style: italic;
+}
+
+::selection {
+    background-color: yellow;
+    color: black;
+}
+
+.note::before {
+    content: "Note: ";
+    font-weight: bold;
+}
+
+nav a {
+    margin-right: 15px;
+}
