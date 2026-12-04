@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: ghostwhite;
+    color: midnightblue;
+    margin: 0;
+    font-size: 1em;                  
+}
+
+
+.site-header {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+    min-height: 20vh;                
+    padding-top: 3vh;
+}
+
+.logo {
+    font-size: 8vw;                  
+    margin: 0;
+}
+
+.section-title {
+    color: darkcyan;
+    margin-bottom: 1em;
+}
+
+
+.product-card {
+    background-color: white;
+    border: 2px solid lightskyblue;
+    padding: 1em;                   
+    height: 100%;
+}
+
+.product-img img {
+    width: 100%;                    
+    height: 10em;
+    object-fit: cover;
+}
+
+.product-name {
+    color: darkcyan;
+}
+
+.product-price {
+    font-weight: bold;
+    color: steelblue;
+}
+
+.btn-buy {
+    background-color: steelblue;
+    color: white;
+    border: none;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+.btn-buy:hover {
+    background-color: navy;
+}
+
+.site-footer {
+    background-color: steelblue;
+    color: white;
+    padding: 1em;
+    margin-top: 2em;
+}
+
+
+@media (min-width: 600px) {
+    body  { font-size: 1.1em; }
+    .logo { font-size: 5vw; }
+}
+
+
+@media (min-width: 1000px) {
+    body  { font-size: 1.2em; }
+    .logo { font-size: 4vw; }
+    .product-img img { height: 12em; }
+}
