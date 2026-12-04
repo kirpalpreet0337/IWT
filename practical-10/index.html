@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Demo - Kirpalpreet Singh</title>
+
+    <!-- External CSS: linked from style.css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS: written inside the style tag -->
+    <style>
+        h2 {
+            color: #1a3c6e;                 /* hex color */
+            text-decoration: underline;
+        }
+        .highlight {
+            background-color: yellow;
+        }
+        #note {
+            color: rgb(200, 0, 0);          /* rgb color */
+            font-size: 1.2em;               /* em unit */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My CSS Practical</h1>
+
+    <h2>Internal CSS</h2>
+    <p>This heading is styled by the internal style tag.</p>
+    <p class="highlight">This paragraph uses a class selector.</p>
+    <p id="note">This paragraph uses an id selector.</p>
+
+    <h2>Inline CSS</h2>
+    <p style="color: green; font-size: 20px;">This paragraph is styled using inline CSS.</p>
+
+    <h2>External CSS</h2>
+    <p>This text is styled by the style.css file.</p>
+    <p class="fancy">Typography and text styling: font, spacing, case and alignment.</p>
+
+</body>
+</html>
