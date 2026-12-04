@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Portal</h1>
+        <p>B.Tech CSE, First Year</p>
+    </header>
+
+    <nav>
+        <a href="#courses">Courses</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <table border="1" cellpadding="6" cellspacing="0">
+                <tr>
+                    <th>Subject</th>
+                    <th>Faculty</th>
+                </tr>
+                <tr>
+                    <td>Internet and Web Technologies</td>
+                    <td>Ms. Renu Popli</td>
+                </tr>
+            </table>
+            <p><button type="button">Download Syllabus</button></p>
+        </section>
+
+        <section id="notices">
+            <h2>Notices</h2>
+            <ul>
+                <li>Submit the IWT practical file on time.</li>
+                <li>Exam schedule will be shared soon.</li>
+            </ul>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="comments">Comments:</label><br>
+                    <textarea id="comments" name="comments" rows="3" cols="30" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">Submit</button>
+                    <button type="reset">Clear</button>
+                </p>
+            </form>
+           </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>END</p>
+    </footer>
+
+</body>
+</html>
