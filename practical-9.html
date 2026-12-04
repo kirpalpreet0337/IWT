@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Accessible Version</title>
+</head>
+<body>
+
+    <!-- Skip link -->
+    <a href="#main">Skip to main content</a>
+
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu7mUIUo5v-fpeTXABTLNFZK6ppTzDh9yCy6bp4xDaC7oxwudSTnDRW8s&s=10" alt="College logo" width="80" height="80">
+        <h1>Student Portal</h1>
+        <p>Welcome, Kirpalpreet Singh | B.Tech CSE, First Year</p>
+    </header>
+
+    <!-- aria-label tells screen readers what this menu is -->
+    <nav>
+        <a href="#courses">Courses</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main id="main">
+
+        <section id="courses" aria-labelledby="courses-heading">
+            <h2 id="courses-heading">My Courses</h2>
+            <table border="1" cellpadding="6" cellspacing="0">
+                <tr>
+                    <th scope="col">Subject</th>
+                    <th scope="col">Faculty</th>
+                </tr>
+                <tr>
+                    <td>Internet and Web Technologies</td>
+                    <td>Ms. Renu Popli</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="notices" aria-labelledby="notices-heading">
+            <h2 id="notices-heading">Notices</h2>
+            <ul>
+                <li>Submit the IWT practical file on time.</li>
+                <li>Exam schedule will be shared soon.</li>
+            </ul>
+        </section>
+
+        <section id="feedback" aria-labelledby="feedback-heading">
+            <h2 id="feedback-heading">Feedback</h2>
+            <p id="form-help">Fields marked * are required.</p>
+
+            <form action="#" method="post" aria-describedby="form-help">
+                <p>
+                    <label for="name">Full Name *</label><br>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email *</label><br>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </p>
+
+                <!-- fieldset and legend group related radio buttons -->
+                <fieldset>
+                    <legend>Rating *</legend>
+                    <input type="radio" id="good" name="rating" value="good" required>
+                    <label for="good">Good</label>
+                    <input type="radio" id="average" name="rating" value="average">
+                    <label for="average">Average</label>
+                    <input type="radio" id="poor" name="rating" value="poor">
+                    <label for="poor">Poor</label>
+                </fieldset>
+
+                <p>
+                    <label for="comments">Comments *</label><br>
+                    <textarea id="comments" name="comments" rows="3" cols="30" required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit Feedback</button>
+                    <button type="reset">Clear</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p><a href="#main">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
