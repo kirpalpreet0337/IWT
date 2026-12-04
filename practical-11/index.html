@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile - CSS Selectors</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: navy;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .info {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        
+        #name {
+            color: darkgreen;
+            font-size: 24px;
+        }
+
+       
+        a[target="_blank"] {
+            color: red;
+        }
+
+        ul li {               
+            list-style-type: square;
+        }
+        div > p {             
+            font-style: italic;
+        }
+        h2, h3 {               
+            border-bottom: 1px solid gray;
+        }
+
+     
+        p {
+            color: blue;               
+        }
+        .special {
+            color: orange;              
+        }
+        #winner {
+            color: purple;              
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="info">
+        <h2>Personal Details</h2>
+        <p id="name">Kirpalpreet Singh</p>
+        <p>B.Tech CSE, First Year</p>
+    </div>
+
+    <h3>Subjects</h3>
+    <ul>
+        <li>Internet and Web Technologies</li>
+        <li>Linear Algebra and Calculus</li>
+        <li>Structured Programming in C</li>
+    </ul>
+
+    <h3>Links</h3>
+    <p><a href="https://www.youtube.com/" target="_blank">Opens in new tab (attribute selector)</a></p>
+    <p><a href="https://www.google.com/">Opens in same tab (no match)</a></p>
+
+    <h3>Specificity Test</h3>
+    <p>Only element rule: blue.</p>
+    <p class="special">Class beats element: orange.</p>
+    <p class="special" id="winner">ID beats class and element: purple.</p>
+    <p class="special" style="color: red;">Inline beats ID, class and element: red.</p>
+
+</body>
+</html>
