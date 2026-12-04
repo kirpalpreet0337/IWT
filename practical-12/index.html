@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Service Cards - Box Model</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+       
+        .card {
+            display: inline-block;          
+            vertical-align: top;
+            box-sizing: border-box;         
+            width: 250px;                  
+            height: 220px;                 
+            margin: 10px;                  
+            padding: 15px;                 
+            border: 2px solid #1a3c6e;      
+            border-radius: 8px;
+            background-color: white;        
+        }
+
+        .card h2 {
+            margin: 0 0 10px 0;            
+            padding-bottom: 5px;
+            border-bottom: 1px solid gray;
+            color: #1a3c6e;
+        }
+
+        .price {
+            font-weight: bold;
+            color: green;
+        }
+
+        
+        .web    { background-color: lightyellow; }
+        .app    { background-color: lightcyan; }
+
+       
+        .compare {
+            box-sizing: content-box;       
+            background-color: mistyrose;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Services</h1>
+
+    <div class="card">
+        <h2>Web Design</h2>
+        <p>Simple and responsive websites for students and small businesses.</p>
+        <p class="price">Rs. 2000</p>
+    </div>
+
+    <div class="card web">
+        <h2>App Development</h2>
+        <p>Basic mobile and desktop apps built with modern tools.</p>
+        <p class="price">Rs. 5000</p>
+    </div>
+
+    <div class="card app compare">
+        <h2>Tutoring</h2>
+        <p>Help with HTML, CSS and C programming. This card uses content-box.</p>
+        <p class="price">Rs. 500</p>
+    </div>
+
+</body>
+</html>
