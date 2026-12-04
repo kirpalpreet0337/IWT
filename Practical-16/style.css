@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f6f9;
+}
+
+/* ---------- KEYFRAME ANIMATION: heading fades in ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+h1 {
+    animation: fadeIn 1.5s ease-out;
+}
+
+/* ---------- IMAGE: transform + transition ---------- */
+.photo {
+    border-radius: 8px;
+    transition: transform 0.5s;          /* smooth change over 0.5 seconds */
+}
+.photo:hover {
+    transform: scale(1.1) rotate(3deg);  /* zoom and tilt */
+}
+
+/* ---------- BUTTON: transition + transform ---------- */
+.btn {
+    background-color: #1a3c6e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+.btn:hover {
+    background-color: green;
+    transform: translateY(-4px);         /* move up */
+}
+.btn:active {
+    transform: scale(0.95);              /* shrink when clicked */
+}
+
+/* ---------- KEYFRAME ANIMATION: pulsing button ---------- */
+@keyframes pulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+.pulse {
+    animation: pulse 1.5s infinite;      /* repeats forever */
+}
+
+/* ---------- CARDS: transition + transform ---------- */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.card {
+    width: 200px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);        /* lift up */
+    box-shadow: 0 8px 15px gray;
+}
+
+/* ---------- KEYFRAME ANIMATION: spinning loader ---------- */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+.loader {
+    width: 40px;
+    height: 40px;
+    margin: 30px auto;
+    border: 5px solid lightgray;
+    border-top: 5px solid #1a3c6e;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* ---------- KEYFRAME ANIMATION: moving text ---------- */
+@keyframes slide {
+    0%   { transform: translateX(-100px); }
+    50%  { transform: translateX(100px); }
+    100% { transform: translateX(-100px); }
+}
+.moving {
+    color: #1a3c6e;
+    font-weight: bold;
+    animation: slide 4s ease-in-out infinite;
+}
