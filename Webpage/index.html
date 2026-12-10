@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Cozy Spot café: coffee, snacks, and desserts.">
+  <title>The Cozy Spot | Café</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">☕ The Cozy Spot</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#links" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="links">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero text-center">
+    <div class="container">
+      <h1>The Cozy Spot</h1>
+      <p class="lead">Fresh coffee, warm snacks and a quiet corner for you.</p>
+      <a href="#menu" class="btn btn-cafe btn-lg">See the menu</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- About -->
+<section id="about" class="container py-5 text-center">
+  <h2>About us</h2>
+  <img src="pic.jpeg" class="img-fluid rounded-circle my-3" width="350" alt="Our two baristas serving coffee">
+  <p>We are a small café where friends meet, students study and everybody is welcomed.</p>
+</section>
+
+    <!-- Menu -->
+    <section id="menu" class="container py-5">
+      <h2 class="text-center mb-4">Our menu</h2>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyqfLz5UngmrX3P9Rd9S-cWezwhADjuq0m5bcq1T-wjw&s=10" class="card-img-top" alt="Grilled sandwich">
+            <div class="card-body">
+              <span class="badge text-bg-warning">Snack</span>
+              <h3 class="h5 mt-2">Grilled sandwich</h3>
+              <p>Crispy toast with fresh veggies and cheese.</p>
+              <strong>₹110</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbU4Uk5o4A3mvL--R4Ok6jFzeI0SkJOhn5Ky_LP8uTZA&s=10" class="card-img-top" alt="French fries">
+            <div class="card-body">
+              <span class="badge text-bg-warning">Snack</span>
+              <h3 class="h5 mt-2">French fries</h3>
+              <p>Golden, crunchy and lightly salted.</p>
+              <strong>₹90</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKgae6KFiwdV6y8vN2-3fbxLV5aGzwZ398Q9fhQJeFu7MCbLo5j3vQk2Vw&s=10" class="card-img-top" alt="Cappuccino" height="350px">
+            <div class="card-body">
+              <span class="badge text-bg-warning">Drink</span>
+              <h3 class="h5 mt-2">Cappuccino</h3>
+              <p>Rich espresso with creamy milk foam.</p>
+              <strong>₹120</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP-rALwAswTdLkgG9yQ5qgUyFG-ZbZxUDJfnvDpJSSQQ&s=10" class="card-img-top" alt="Cold coffee" height="350px">
+            <div class="card-body">
+              <span class="badge text-bg-warning">Drink</span>
+              <h3 class="h5 mt-2">Cold coffee</h3>
+              <p>Chilled, smooth and topped with cream.</p>
+              <strong>₹130</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG45gaCZtKreF3HCIH23oqELPCxo4lFnF630yKldLjkA&s=10" class="card-img-top" alt="Chocolate brownie" >
+            <div class="card-body">
+              <span class="badge text-bg-warning">Dessert</span>
+              <h3 class="h5 mt-2">Chocolate brownie</h3>
+              <p>Fudgy brownie with a scoop of ice cream.</p>
+              <strong>₹130</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLnjUy5_Lw7J0TJg8PBhGLRDOWHuY4VQ8osZBBrtvtLH13pa18QVvRO5e&s=10" class="card-img-top" alt="Strawberry cheesecake" height="350px">
+            <div class="card-body">
+              <span class="badge text-bg-warning">Dessert</span>
+              <h3 class="h5 mt-2">Strawberry cheesecake</h3>
+              <p>Creamy slice with a sweet strawberry top.</p>
+              <strong>₹180</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="text-center py-4">
+    <p class="mb-1">Open daily, 9 am to 6 pm</p>
+    <p class="mb-0">Phone: 98782-18200, 88725-31859 | Address: Leela Bhawan, Opp. Gopal Sweets, Patiala, PB. 147001</p>
+    
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
